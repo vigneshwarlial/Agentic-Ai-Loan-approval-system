@@ -1,0 +1,8 @@
+anthropic==0.42.0
+streamlit==1.41.1
+python-dotenv==1.0.1
+requests==2.32.3
+fastapi==0.109.0
+uvicorn==0.27.0
+pydantic==2.6.0
+httpx==0.25.0

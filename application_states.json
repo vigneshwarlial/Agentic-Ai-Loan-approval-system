@@ -1,0 +1,70 @@
+{
+  "APP-20260703014857": {
+    "application_id": "APP-20260703014857",
+    "processing_status": "FAILED",
+    "submission_time": "2026-07-03T01:48:57.808646",
+    "stages": {
+      "PROFILE_ANALYZED": {
+        "status": "analyzing"
+      },
+      "FAILED": {
+        "error": "ApplicantProfileAgent API Error: Error code: 401 - {'error': {'message': \"key not allowed to access model. This key can only access models=['global.anthropic.claude-opus-4-5-20251101-v1:0', 'global.anthropic.claude-sonnet-4-6', 'global.anthropic.claude-haiku-4-5-20251001-v1:0']. Tried to access claude-sonnet-5\", 'type': 'key_model_access_denied', 'param': 'model', 'code': '401'}}",
+        "failed_at": "2026-07-03T01:48:57.863556"
+      }
+    },
+    "last_updated": "2026-07-03T01:48:57.863653",
+    "updated_at": "2026-07-03T01:48:57.863734"
+  },
+  "APP-20260703015217": {
+    "application_id": "APP-20260703015217",
+    "processing_status": "FAILED",
+    "submission_time": "2026-07-03T01:52:17.551911",
+    "stages": {
+      "PROFILE_ANALYZED": {
+        "age_assessment": "At 35 years old, the applicant is in a prime borrowing age bracket. This age represents financial maturity with likely established career progression, stable income patterns, and sufficient remaining working years (approximately 30 years until standard retirement) to comfortably service a 60-month loan obligation. Age poses no concern for loan approval.",
+        "employment_stability": "HIGH",
+        "location_risk": "LOW",
+        "profile_risk_level": "LOW",
+        "profile_factors": [
+          "Prime borrowing age of 35 with strong repayment capacity window",
+          "Salaried employment indicates consistent and predictable income stream",
+          "Strong credit score of 750 reflects responsible credit management history",
+          "Zero liabilities significantly improves debt-to-income ratio and repayment capacity",
+          "Annual income of $75,000 in New York, NY is above median but moderate for the market",
+          "New York, NY is a major economic hub with strong employment market and economic stability",
+          "Loan-to-income ratio of approximately 3.33x is within acceptable lending thresholds",
+          "60-month tenure is a standard and manageable loan repayment period",
+          "No existing liabilities reduces overall financial risk exposure",
+          "New York economic environment supports stable employment and income growth potential"
+        ],
+        "confidence": 0.88
+      },
+      "RISK_ANALYZED": {
+        "dti_assessment": "The DTI ratio of 66.7% is significantly above the acceptable threshold of 50%, falling into the 'Risky' category. With a proposed monthly EMI consuming approximately $4,167 per month against a gross monthly income of $6,250, the applicant would have very limited financial flexibility for living expenses, savings, and emergency funds. This level of debt burden poses a substantial repayment risk.",
+        "lti_assessment": "The LTI ratio of 3.33x falls within the 'Acceptable' range of 3-5x. The loan amount of $250,000 is 3.33 times the annual income of $75,000, which is within manageable bounds from a total debt perspective. However, it is on the lower end of the acceptable range and should be evaluated carefully in conjunction with the high DTI ratio.",
+        "liabilities_concern": "LOW",
+        "income_sufficiency": "BORDERLINE",
+        "financial_risk_level": "HIGH",
+        "financial_factors": [
+          "DTI ratio of 66.7% is critically high, exceeding the 50% risky threshold by 16.7 percentage points, indicating severe monthly cash flow strain",
+          "Monthly EMI of approximately $4,167 against a monthly income of $6,250 leaves only $2,083 for all living expenses, savings, and emergencies",
+          "LTI ratio of 3.33x is within the acceptable range, providing some comfort on the total loan quantum relative to income",
+          "Zero existing liabilities is a positive factor, indicating no current debt obligations competing with the proposed loan repayment",
+          "Credit score of 750 reflects strong creditworthiness and responsible past credit behavior, reducing default probability",
+          "Salaried employment provides income stability and predictability, which partially mitigates repayment risk",
+          "Age of 35 with a 60-month tenure means the loan concludes at age 40, which is within productive earning years \u2014 a favorable factor",
+          "New York, NY location implies higher cost of living, which further exacerbates the financial strain from a high DTI ratio",
+          "Income of $75,000 in a high cost-of-living city like New York may not provide adequate buffer after EMI payments for essential expenses",
+          "No existing liabilities suggest the applicant has been debt-free, which may indicate either strong financial discipline or limited credit history depth"
+        ],
+        "confidence": 0.82
+      },
+      "FAILED": {
+        "error": "ComplianceActionAgent JSON Parse Error: Expecting ',' delimiter: line 10 column 6 (char 322)",
+        "failed_at": "2026-07-03T01:53:04.124945"
+      }
+    },
+    "last_updated": "2026-07-03T01:53:04.125075",
+    "updated_at": "2026-07-03T01:53:04.125185"
+  }
+}

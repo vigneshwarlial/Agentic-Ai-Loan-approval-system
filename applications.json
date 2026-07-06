@@ -1,0 +1,72 @@
+{
+  "APP-20260702090550": {
+    "age": 30,
+    "income": 75000.0,
+    "employment_type": "Salaried",
+    "credit_score": 750,
+    "loan_amount": 250000.0,
+    "tenure_months": 60,
+    "existing_liabilities": 0.0,
+    "location": "New York, NY",
+    "timestamp": "2026-07-02T09:05:53.341218",
+    "decision": {}
+  },
+  "APP-20260702090746": {
+    "age": 35,
+    "income": 75000.0,
+    "employment_type": "Salaried",
+    "credit_score": 750,
+    "loan_amount": 250000.0,
+    "tenure_months": 60,
+    "existing_liabilities": 0.0,
+    "location": "New York, NY",
+    "timestamp": "2026-07-02T09:07:48.167657",
+    "decision": {}
+  },
+  "APP-20260703013259": {
+    "age": 35,
+    "income": 75000.0,
+    "employment_type": "Salaried",
+    "credit_score": 750,
+    "loan_amount": 250000.0,
+    "tenure_months": 60,
+    "existing_liabilities": 0.0,
+    "location": "New York, NY",
+    "timestamp": "2026-07-03T01:32:59.751005",
+    "decision": {
+      "status": "UNDER_REVIEW",
+      "interest_rate": "N/A",
+      "recommendation": "Error during analysis: Error code: 401 - {'error': {'message': \"key not allowed to access model. This key can only access models=['global.anthropic.claude-opus-4-5-20251101-v1:0', 'global.anthropic.claude-sonnet-4-6', 'global.anthropic.claude-haiku-4-5-20251001-v1:0']. Tried to access claude-opus-4-8\", 'type': 'key_model_access_denied', 'param': 'model', 'code': '401'}}",
+      "risk_factors": [
+        "API Error"
+      ],
+      "confidence": "0.0%"
+    }
+  },
+  "APP-20260703014857": {
+    "age": 35,
+    "income": 75000.0,
+    "employment_type": "Salaried",
+    "credit_score": 750,
+    "loan_amount": 250000.0,
+    "tenure_months": 60,
+    "existing_liabilities": 0.0,
+    "location": "New York, NY",
+    "application_id": "APP-20260703014857",
+    "submission_time": "2026-07-03T01:48:57.807321",
+    "saved_at": "2026-07-03T01:48:57.807555"
+  },
+  "APP-20260703015217": {
+    "age": 35,
+    "income": 75000.0,
+    "employment_type": "Salaried",
+    "credit_score": 750,
+    "loan_amount": 250000.0,
+    "tenure_months": 60,
+    "existing_liabilities": 0.0,
+    "location": "New York, NY",
+    "application_id": "APP-20260703015217",
+    "submission_time": "2026-07-03T01:52:17.550186",
+    "saved_at": "2026-07-03T01:52:17.550711"
+  }
+}
